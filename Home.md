@@ -1,0 +1,3 @@
+Welcome to the MangoMusic wiki!
+
+* [Background/Overview](background-overview)
