@@ -30,14 +30,15 @@ Day 1
 Day 2
 * Splash Page
     * Maggie
-* Login Frontend
-    * Maggie
+* User Auth Models and Validations
+* Login Frontend Components
+    * Cat, Maggie
 * Register Frontend
-   * Maggie
+   * Cat, Maggie
 * Design structure of database Document
-   * Collaborative
-* Posts Backend utilizing Spotify API (CRUD)
-   * Collaborative
+   * Abigail
+* Posts Backend Models and Validations
+   * Johnny
 
 Day 3
 * Seed Users
