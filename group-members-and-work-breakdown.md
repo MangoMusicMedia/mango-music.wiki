@@ -42,14 +42,17 @@ Day 2
 
 Day 3
 * Seed Users
+    * Cat
 * Demo User
+   * Maggie
 * Seed Posts
+   * Cat
 * Post Frontend
 * Post Comments Backend (CRUD)
+    * Johnny
 * Post Likes Backend (CRD)
+    * Johnny
 * Follows Backend (CRD)
-* Feed backend
-
 
 Day 4
 * Update post Frontend for comments and likes
